@@ -6,4 +6,4 @@ Contents:
 4. User Interface For any of the screens you have noted, describe the details. Be particular for the in- game interaction the player does. 
 5. Gameplay Describe the mechanic or rules of the game. For example, what is the result of a player move, what is a legal move, and so on. 
 6. Assets List (no need for graphics in this basic document) what assets, in this case images and audio files are needed. 
- 
+ [a](https://github.com/millarthekillar/battleship.wiki.git)
