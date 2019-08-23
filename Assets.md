@@ -1,4 +1,4 @@
-This game will require the following assets: 
+The game will require the following assets: 
 
 * Background / map sprite with grid overlay including coordinate system along the edge (A-j, 1-10).
 
