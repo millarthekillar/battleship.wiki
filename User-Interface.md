@@ -8,3 +8,5 @@ This is an overview of the game UI and player's interaction.
 
 The left grid is player's water. The right grid is the enemy water.
 Player select a coordination on the right grid to fire. Red dot will appears if player are correctly guessed a space that is occupied by one of his ships. A white dot will appears if there is no ship in the coordination.
+
+[<-- Back to Home](https://github.com/millarthekillar/battleship/wiki)
