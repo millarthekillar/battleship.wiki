@@ -8,3 +8,5 @@ The target platform for the battleship game is PC and mobile.
 The visual and audio styles are realistic with some creative liberties.
 
 ![](https://github.com/millarthekillar/battleship/blob/master/jt9vnvh4zcjjmqzijwiu.jpg?raw=true) (A real battleship which the game is based on)
+
+[<--- Back to Home](https://github.com/millarthekillar/battleship/wiki)
