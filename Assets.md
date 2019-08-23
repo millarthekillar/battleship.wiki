@@ -7,4 +7,9 @@ This game will require the following assets:
 * Sprites for empty squares (missed), and sprites for hit squares.
 
 * Sound effect for opening fire.
-* Sound effect for missing
+
+* Sound effect for missing. 
+
+* Sound effect for hitting.
+
+* Ambient background noise.
