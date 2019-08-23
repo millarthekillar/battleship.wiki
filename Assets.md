@@ -1,6 +1,6 @@
 The game will require the following assets: 
 
-* Background / map sprite with grid overlay including coordinate system along the edge (A-j, 1-10).
+* Background / map sprite with grid overlay including coordinate system along the edge (A-J, 1-10).
 
 * Sprites for for each ship (Carrier, Battleship, Cruiser, Submarine, Patrol boat).
 
