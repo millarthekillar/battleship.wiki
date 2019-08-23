@@ -7,3 +7,5 @@ Our developmentteam consists of the members:
 * Son
 
 The game we are developing is titled "Battleship"
+
+[<--- Back to Home](https://github.com/millarthekillar/battleship/wiki)
