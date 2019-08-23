@@ -12,4 +12,4 @@ Contents:
 
 [5. Gameplay ](https://github.com/millarthekillar/battleship/wiki/Game-Play)
 
-[6. Assets ](https://github.com/millarthekillar/battleship/wiki/Game-Play)
+[6. Assets ](https://github.com/millarthekillar/battleship/wiki/Assets)
