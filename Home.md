@@ -1,4 +1,5 @@
 Welcome to the battleship wiki!
+
 Contents:
 
 [1. Team and Title Details](https://github.com/millarthekillar/battleship/wiki/Overview)
