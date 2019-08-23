@@ -12,4 +12,4 @@ The game will require the following assets:
 
 * Sound effect for hitting.
 
-* Ambient background noise.
+* Ambient background sound effects.
