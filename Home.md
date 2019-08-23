@@ -6,7 +6,7 @@ Contents:
 
 [2. Overview of the gameplay](https://github.com/millarthekillar/battleship/wiki/Overview)
 
-[3. Game screens and flow ](https://github.com/millarthekillar/battleship/wiki/Overview)
+[3. Game screens and flow ](https://github.com/millarthekillar/battleship/wiki/Game-screens-and-flow)
 
 [4. User Interface ](https://github.com/millarthekillar/battleship/wiki/User-Interface)
 
