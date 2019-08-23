@@ -20,3 +20,4 @@ The game will require the following assets:
 
 * Ambient background sound effects.
 
+[<--- Back to Home](https://github.com/millarthekillar/battleship/wiki)
