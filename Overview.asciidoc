@@ -1,0 +1,6 @@
+Battleship is a game where two players arrange an assortment of ships that vary in size on a board (10x10) and then take turns calling out coordinates which they believe an enemy ship is located.
+
+The target platform for the battleship game is mobile.
+
+The visual and audio styles are realistic with come creative liberties for creative licence
+
