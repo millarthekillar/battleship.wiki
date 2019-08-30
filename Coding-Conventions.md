@@ -9,7 +9,12 @@ Use parentheses to make clauses in an expression apparent, as shown in the follo
 
 
 # Naming Conventions
-Use camelCase?
+Use camelCase for arguments and variables
+Use PascalCase for names of class/method/constructor...
+
+No SCREAMING CAPS (all caps)
+
+Try to not use abbreviated words for naming things. Exemptions can be made.
 
 
 
@@ -29,4 +34,4 @@ Just make a new line under what you want to comment and use // (make sure there 
 
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
-
+https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md
