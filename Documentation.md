@@ -8,3 +8,7 @@ Responsible for the player inputs during the deployment phase of the game. This 
 * selecting to end the deployment phase
 
 **DiscoveryController.vb**
+
+Responsible for the player inputs during the discovery phase of the game. This includes:
+
+* corresponding damage to where the mouse is clicked if a ship is present
