@@ -1,13 +1,13 @@
 **battleships**
      
-|     **bin**
+|**bin**
 
-          **Debug**
+||**Debug**
 
-     **lib**
+|**lib**
      
-     **Resources**
+|**Resources**
      
-     **src**
+|**src**
 
-     **tmp**
+|**tmp**
