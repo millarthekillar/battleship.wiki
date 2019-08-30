@@ -2,6 +2,8 @@
 
      **bin**
 
+          **Debug**
+
      **lib**
      
      **Resources**
