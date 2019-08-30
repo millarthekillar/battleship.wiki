@@ -1,4 +1,5 @@
 **DeploymentController.vb**
+
 Responsible for the player inputs during the deployment phase of the game. This includes:
 * placing ships in a location on the board
 * deciding ship orientation
