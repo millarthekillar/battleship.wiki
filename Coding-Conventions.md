@@ -6,11 +6,11 @@ If continuation lines are not indented automatically, indent them one tab stop (
 Add at least one blank line between method definitions and property definitions.
 Use parentheses to make clauses in an expression apparent, as shown in the following code.
 
-Preferably use predefined type names like int, float, string instead of Int32, String, Single.
-
 # Naming Conventions
 Use camelCase for arguments and variables
 Use PascalCase for names of class/method/constructor...
+
+Preferably use predefined type names like int, float, string instead of Int32, String, Single.
 
 No SCREAMING CAPS (all caps)
 
