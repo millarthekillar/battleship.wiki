@@ -1,5 +1,6 @@
 **battleships**
-     **bin**
+     
+|     **bin**
 
           **Debug**
 
