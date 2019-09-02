@@ -1,26 +1,22 @@
 **DeploymentController.vb**
 
-Responsible for the player inputs during the deployment phase of the game. This includes:
-* placing ships in a location on the board
-* deciding ship orientation
-* randomising the ship deployment
-* Filling in the tiles corresponding to the ships the user has placed
-* selecting to end the deployment phase
+Documentation:
+* Summary of the file's purpose
+* Summary of large blocks of code's function
+* Details function of specific lines of code
 
 **DiscoveryController.vb**
 
-Responsible for the player inputs during the discovery phase of the game. This includes:
-
-* Initiating the attack at the position the mouse is clicked
-* corresponding damage to where the mouse is clicked if a ship is present
+Documentation:
+* Summary of the file's purpose
+* Brief explanation of what each section of code does
 
 **EndingGameController.vb**
 
-Documentation summarising:
+Documentation:
 
-* How this file is responsible for managing interactions at the end of the game
-* The code that displays the end of game screen
-* The code that handles user input on this screen
+* Summary of the file's purpose
+* Brief explanation of what each section of code does
 
 **GameController.vb**
 
@@ -34,6 +30,7 @@ Documentation:
 Documentation:
 * No summary of purpose of file
 * Brief explanation of some lines of code
+* More documentation should be included
 
 **GameResources.vb**
 
@@ -41,6 +38,7 @@ Documentation:
 * No summary of purpose of file
 * Code blocks in first half of file have purpose described
 * Very few comments in second half of file
+* More documentation should be included
 
 **GameState.vb**
 
